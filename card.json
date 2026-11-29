@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Sat 28 Nov",
-  "now": 6,
-  "hi": 10,
+  "date": "Sun 29 Nov",
+  "now": 8,
+  "hi": 11,
   "lo": 6,
-  "condition": "rain",
-  "summary": "Showers · 4mm rain",
+  "condition": "sunny",
+  "summary": "Sunny after fog · 10% rain",
   "headlines": [
-    "Lloyds banking apps hit by payday outage",
-    "Canada court upholds most of Quebec secular law",
-    "Marc Marquez to retire from MotoGP after Valencia"
+    "DWP confirms cyber-attack; benefit payments continue",
+    "Spain votes in snap election as Vox eyes power",
+    "Wales beat Japan 40-10 to end Nations campaign"
   ]
 }
