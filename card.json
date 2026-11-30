@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Sun 29 Nov",
-  "now": 8,
-  "hi": 11,
-  "lo": 6,
-  "condition": "sunny",
-  "summary": "Sunny after fog · 10% rain",
+  "date": "Mon 30 Nov",
+  "now": 9,
+  "hi": 13,
+  "lo": 9,
+  "condition": "rain",
+  "summary": "Rain later · 95% rain",
   "headlines": [
-    "DWP confirms cyber-attack; benefit payments continue",
-    "Spain votes in snap election as Vox eyes power",
-    "Wales beat Japan 40-10 to end Nations campaign"
+    "Spain's PP wins election, set to govern with Vox",
+    "New EU car rules target brakes, tyres and batteries",
+    "Beach Boys co-founder Mike Love dies at 85"
   ]
 }
