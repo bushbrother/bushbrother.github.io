@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Mon 30 Nov",
-  "now": 9,
-  "hi": 13,
-  "lo": 9,
+  "date": "Tue 1 Dec",
+  "now": 11,
+  "hi": 14,
+  "lo": 11,
   "condition": "rain",
-  "summary": "Rain later · 95% rain",
+  "summary": "Light rain · 95% rain",
   "headlines": [
-    "Spain's PP wins election, set to govern with Vox",
-    "New EU car rules target brakes, tyres and batteries",
-    "Beach Boys co-founder Mike Love dies at 85"
+    "Burnham: AI tools used in cyberattack on UK welfare ministry",
+    "Merz and Meloni meet in Rome on Ukraine and defence",
+    "Caracas sets record for world's largest marching band"
   ]
 }
