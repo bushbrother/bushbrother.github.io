@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Tue 1 Dec",
-  "now": 11,
-  "hi": 14,
-  "lo": 11,
+  "date": "Wed 2 Dec",
+  "now": 13,
+  "hi": 13,
+  "lo": 1,
   "condition": "rain",
-  "summary": "Light rain · 95% rain",
+  "summary": "Heavy rain · 90% rain",
   "headlines": [
-    "Burnham: AI tools used in cyberattack on UK welfare ministry",
-    "Merz and Meloni meet in Rome on Ukraine and defence",
-    "Caracas sets record for world's largest marching band"
+    "Sir Michael Caine, much-loved British actor, dies aged 93",
+    "EU Commission clears Cyprus to join Schengen area",
+    "Investor Warren Buffett dies at 96 after six decades"
   ]
 }
