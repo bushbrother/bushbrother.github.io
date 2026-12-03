@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Wed 2 Dec",
-  "now": 13,
-  "hi": 13,
-  "lo": 1,
+  "date": "Thu 3 Dec",
+  "now": 9,
+  "hi": 10,
+  "lo": 9,
   "condition": "rain",
-  "summary": "Heavy rain · 90% rain",
+  "summary": "Overcast, drizzle · 70% rain",
   "headlines": [
-    "Sir Michael Caine, much-loved British actor, dies aged 93",
-    "EU Commission clears Cyprus to join Schengen area",
-    "Investor Warren Buffett dies at 96 after six decades"
+    "Britons may need to work into their 70s, OBR official warns",
+    "Europe's largest owl forces Norway to pause data centre",
+    "Earth's November temperatures smash records"
   ]
 }
