@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Thu 3 Dec",
-  "now": 9,
-  "hi": 10,
-  "lo": 9,
+  "date": "Fri 4 Dec",
+  "now": 10,
+  "hi": 12,
+  "lo": 6,
   "condition": "rain",
-  "summary": "Overcast, drizzle · 70% rain",
+  "summary": "Cloudy, drizzle · 30% rain",
   "headlines": [
-    "Britons may need to work into their 70s, OBR official warns",
-    "Europe's largest owl forces Norway to pause data centre",
-    "Earth's November temperatures smash records"
+    "UK delays Rosebank oilfield decision until 2027",
+    "Venezuela opposition leader Gonzalez returns from exile",
+    "Sei whale and Arabian oryx bounce back, IUCN says"
   ]
 }
