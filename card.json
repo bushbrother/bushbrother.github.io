@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Fri 4 Dec",
-  "now": 10,
-  "hi": 12,
-  "lo": 6,
-  "condition": "rain",
-  "summary": "Cloudy, drizzle · 30% rain",
+  "date": "Sat 5 Dec",
+  "now": 8,
+  "hi": 10,
+  "lo": 7,
+  "condition": "cloudy",
+  "summary": "Misty, mostly dry · <5% rain",
   "headlines": [
-    "UK delays Rosebank oilfield decision until 2027",
-    "Venezuela opposition leader Gonzalez returns from exile",
-    "Sei whale and Arabian oryx bounce back, IUCN says"
+    "Hull and East Yorkshire mayor quits Reform UK",
+    "Christine Lagarde elected head of World Economic Forum",
+    "Nvidia shares fall 8% on report of delayed filing"
   ]
 }
