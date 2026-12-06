@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Sat 5 Dec",
-  "now": 8,
-  "hi": 10,
-  "lo": 7,
-  "condition": "cloudy",
-  "summary": "Misty, mostly dry · <5% rain",
+  "date": "Sun 6 Dec",
+  "now": 9,
+  "hi": 9,
+  "lo": 6,
+  "condition": "rain",
+  "summary": "Cloudy, light rain · <5% rain",
   "headlines": [
-    "Hull and East Yorkshire mayor quits Reform UK",
-    "Christine Lagarde elected head of World Economic Forum",
-    "Nvidia shares fall 8% on report of delayed filing"
+    "BBC chief warns funding row is a 'moment of jeopardy'",
+    "Canadian PM to receive Charlemagne Prize for EU ties",
+    "England's Lionesses reach Women's World Cup"
   ]
 }
