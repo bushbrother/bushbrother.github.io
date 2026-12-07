@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Sun 6 Dec",
-  "now": 9,
-  "hi": 9,
-  "lo": 6,
+  "date": "Mon 7 Dec",
+  "now": 8,
+  "hi": 8,
+  "lo": 5,
   "condition": "rain",
-  "summary": "Cloudy, light rain · <5% rain",
+  "summary": "Cloudy · <5% rain",
   "headlines": [
-    "BBC chief warns funding row is a 'moment of jeopardy'",
-    "Canadian PM to receive Charlemagne Prize for EU ties",
-    "England's Lionesses reach Women's World Cup"
+    "Hospitals to be named and shamed over corridor care",
+    "French poll: Cannes mayor Lisnard could tie with Le Pen",
+    "US stock exchanges move to near round-the-clock trading"
   ]
 }
