@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Tue 8 Dec",
-  "now": 6,
-  "hi": 9,
-  "lo": 8,
+  "date": "Wed 9 Dec",
+  "now": 11,
+  "hi": 12,
+  "lo": 11,
   "condition": "rain",
-  "summary": "Rain this evening · 90% rain",
+  "summary": "Cloudy, drizzle · 70% rain",
   "headlines": [
-    "MPs back Burnham's Brexit reset deal with the EU",
-    "Macron to confirm eight new nuclear reactors",
-    "NASA's Roman telescope sends back its first photos"
+    "Fifteen English universities could close within a year",
+    "EU readies trade 'kill switch' in case of China dispute",
+    "Brief bursts of daily activity may cut dementia risk"
   ]
 }
