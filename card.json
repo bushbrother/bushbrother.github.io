@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Wed 9 Dec",
+  "date": "Thu 10 Dec",
   "now": 11,
-  "hi": 12,
-  "lo": 11,
+  "hi": 13,
+  "lo": 6,
   "condition": "rain",
-  "summary": "Cloudy, drizzle · 70% rain",
+  "summary": "Patchy rain · 80% rain",
   "headlines": [
-    "Fifteen English universities could close within a year",
-    "EU readies trade 'kill switch' in case of China dispute",
-    "Brief bursts of daily activity may cut dementia risk"
+    "UK watchdog probes Meta over AI chatbots on WhatsApp",
+    "US Federal Reserve raises rates despite Trump's calls",
+    "GCHQ releases its Christmas puzzle challenge"
   ]
 }
