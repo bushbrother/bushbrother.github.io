@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Thu 10 Dec",
-  "now": 11,
-  "hi": 13,
-  "lo": 6,
-  "condition": "rain",
-  "summary": "Patchy rain · 80% rain",
+  "date": "Fri 11 Dec",
+  "now": 7,
+  "hi": 8,
+  "lo": -3,
+  "condition": "partly_cloudy",
+  "summary": "Sunny spells · 30% rain",
   "headlines": [
-    "UK watchdog probes Meta over AI chatbots on WhatsApp",
-    "US Federal Reserve raises rates despite Trump's calls",
-    "GCHQ releases its Christmas puzzle challenge"
+    "Watchdog: fuel blackspots cost drivers hundreds",
+    "Von der Leyen won't seek another term as EU chief",
+    "Sindarov, 21, wins World Chess Championship"
   ]
 }
