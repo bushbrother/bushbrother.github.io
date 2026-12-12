@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Fri 11 Dec",
-  "now": 7,
-  "hi": 8,
-  "lo": -3,
-  "condition": "partly_cloudy",
-  "summary": "Sunny spells · 30% rain",
+  "date": "Sat 12 Dec",
+  "now": 1,
+  "hi": 10,
+  "lo": 6,
+  "condition": "rain",
+  "summary": "Frosty, rain later · 90% rain",
   "headlines": [
-    "Watchdog: fuel blackspots cost drivers hundreds",
-    "Von der Leyen won't seek another term as EU chief",
-    "Sindarov, 21, wins World Chess Championship"
+    "MPs: £9bn of Covid fraud and error not recovered",
+    "Russia and Ukraine back Trump holiday ceasefires",
+    "Joshua beats Fury on points to win WBA title"
   ]
 }
