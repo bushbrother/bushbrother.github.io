@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Sat 12 Dec",
-  "now": 1,
+  "date": "Sun 13 Dec",
+  "now": 8,
   "hi": 10,
   "lo": 6,
-  "condition": "rain",
-  "summary": "Frosty, rain later · 90% rain",
+  "condition": "cloudy",
+  "summary": "Mostly cloudy · 10% rain",
   "headlines": [
-    "MPs: £9bn of Covid fraud and error not recovered",
-    "Russia and Ukraine back Trump holiday ceasefires",
-    "Joshua beats Fury on points to win WBA title"
+    "Government probes claimed hack of passport data",
+    "Belgian government collapses as PM De Wever quits",
+    "Geminid meteor shower peaks tonight over Europe"
   ]
 }
