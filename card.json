@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Mon 14 Dec",
-  "now": 9,
-  "hi": 13,
+  "date": "Tue 15 Dec",
+  "now": 13,
+  "hi": 14,
   "lo": 11,
   "condition": "rain",
-  "summary": "Light rain early · 30% rain",
+  "summary": "Showers later · 40% rain",
   "headlines": [
-    "BP close to selling its historic North Sea business",
-    "US to host G20 leaders' summit in Miami",
-    "Italy beat Spain 3-1 to win first U-17 World Cup"
+    "Review finds social care failings in England",
+    "Russia confirms holiday ceasefires in Ukraine",
+    "ECB unveils new euro notes with rivers and birds"
   ]
 }
