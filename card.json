@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Tue 15 Dec",
-  "now": 13,
-  "hi": 14,
-  "lo": 11,
+  "date": "Wed 16 Dec",
+  "now": 12,
+  "hi": 13,
+  "lo": 5,
   "condition": "rain",
-  "summary": "Showers later · 40% rain",
+  "summary": "Heavy rain p.m. · 95% rain",
   "headlines": [
-    "Review finds social care failings in England",
-    "Russia confirms holiday ceasefires in Ukraine",
-    "ECB unveils new euro notes with rivers and birds"
+    "Regulator drops £9.1bn motor finance payout scheme",
+    "EU and India set to sign trade deal in Brussels",
+    "Europe funds its own human spaceflight programme"
   ]
 }
