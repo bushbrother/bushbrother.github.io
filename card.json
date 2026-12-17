@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Wed 16 Dec",
-  "now": 12,
-  "hi": 13,
-  "lo": 5,
+  "date": "Thu 17 Dec",
+  "now": 5,
+  "hi": 10,
+  "lo": 8,
   "condition": "rain",
-  "summary": "Heavy rain p.m. · 95% rain",
+  "summary": "Heavy showers · 80% rain",
   "headlines": [
-    "Regulator drops £9.1bn motor finance payout scheme",
-    "EU and India set to sign trade deal in Brussels",
-    "Europe funds its own human spaceflight programme"
+    "Half of UK homes to spend 10% of income on energy",
+    "India and EU sign trade deal covering 2bn people",
+    "2026 to be UK's hottest year on record, Met Office says"
   ]
 }
