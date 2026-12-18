@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Thu 17 Dec",
-  "now": 5,
-  "hi": 10,
+  "date": "Fri 18 Dec",
+  "now": 10,
+  "hi": 11,
   "lo": 8,
   "condition": "rain",
-  "summary": "Heavy showers · 80% rain",
+  "summary": "Rain early · 95% rain",
   "headlines": [
-    "Half of UK homes to spend 10% of income on energy",
-    "India and EU sign trade deal covering 2bn people",
-    "2026 to be UK's hottest year on record, Met Office says"
+    "Burnham plans to replace Lords with an elected Senate",
+    "Ukraine clears key hurdle in its bid to join the EU",
+    "Banksy claims new 'Office Party' mural in Newport, Wales"
   ]
 }
