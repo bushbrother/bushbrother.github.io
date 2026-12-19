@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Fri 18 Dec",
+  "date": "Sat 19 Dec",
   "now": 10,
-  "hi": 11,
-  "lo": 8,
+  "hi": 9,
+  "lo": 7,
   "condition": "rain",
-  "summary": "Rain early · 95% rain",
+  "summary": "Blustery showers · 90% rain",
   "headlines": [
-    "Burnham plans to replace Lords with an elected Senate",
-    "Ukraine clears key hurdle in its bid to join the EU",
-    "Banksy claims new 'Office Party' mural in Newport, Wales"
+    "Grid connection freeze could delay major projects for years",
+    "UN to name caretaker chief after failing to pick new leader",
+    "Sicily offers young people €500 a month to stay on island"
   ]
 }
