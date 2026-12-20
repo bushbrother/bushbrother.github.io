@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Sat 19 Dec",
-  "now": 10,
-  "hi": 9,
-  "lo": 7,
+  "date": "Sun 20 Dec",
+  "now": 7,
+  "hi": 8,
+  "lo": 4,
   "condition": "rain",
-  "summary": "Blustery showers · 90% rain",
+  "summary": "Rain easing · 80% rain",
   "headlines": [
-    "Grid connection freeze could delay major projects for years",
-    "UN to name caretaker chief after failing to pick new leader",
-    "Sicily offers young people €500 a month to stay on island"
+    "Burnham defends plan to abolish the House of Lords",
+    "France passes 2027 budget after no-confidence votes fail",
+    "King records Christmas speech at Highgrove for first time"
   ]
 }
