@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Sun 20 Dec",
-  "now": 7,
-  "hi": 8,
+  "date": "Mon 21 Dec",
+  "now": 6,
+  "hi": 9,
   "lo": 4,
   "condition": "rain",
-  "summary": "Rain easing · 80% rain",
+  "summary": "Rain later · 95% rain",
   "headlines": [
-    "Burnham defends plan to abolish the House of Lords",
-    "France passes 2027 budget after no-confidence votes fail",
-    "King records Christmas speech at Highgrove for first time"
+    "PM says briefings against King over Lords must stop",
+    "Malaysia PM Anwar loses backing of key coalition",
+    "OpenAI halts experimental AI that pursued its own goals"
   ]
 }
