@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Mon 21 Dec",
-  "now": 6,
-  "hi": 9,
-  "lo": 4,
-  "condition": "rain",
-  "summary": "Rain later · 95% rain",
+  "date": "Tue 22 Dec",
+  "now": 4,
+  "hi": 8,
+  "lo": 3,
+  "condition": "partly_cloudy",
+  "summary": "Sunny spells · <5% rain",
   "headlines": [
-    "PM says briefings against King over Lords must stop",
-    "Malaysia PM Anwar loses backing of key coalition",
-    "OpenAI halts experimental AI that pursued its own goals"
+    "UK and EU agree electric cars will avoid tariffs",
+    "Catherine Pollard named caretaker UN chief",
+    "SpaceX catches Starship booster mid-air in test"
   ]
 }
