@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Tue 22 Dec",
-  "now": 4,
-  "hi": 8,
-  "lo": 3,
+  "date": "Wed 23 Dec",
+  "now": 8,
+  "hi": 12,
+  "lo": 9,
   "condition": "partly_cloudy",
-  "summary": "Sunny spells · <5% rain",
+  "summary": "Sunny spells · 20% rain",
   "headlines": [
-    "UK and EU agree electric cars will avoid tariffs",
-    "Catherine Pollard named caretaker UN chief",
-    "SpaceX catches Starship booster mid-air in test"
+    "UK borrowing costs more than double as incomes flatline",
+    "Trump rules out immediate Iran offensive after Eisenkot talks",
+    "Hollywood legend Clint Eastwood dies aged 96"
   ]
 }
