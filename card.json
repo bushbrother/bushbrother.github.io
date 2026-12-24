@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Wed 23 Dec",
-  "now": 8,
-  "hi": 12,
-  "lo": 9,
-  "condition": "partly_cloudy",
-  "summary": "Sunny spells · 20% rain",
+  "date": "Thu 24 Dec",
+  "now": 11,
+  "hi": 13,
+  "lo": 12,
+  "condition": "rain",
+  "summary": "Drizzle later · 40% rain",
   "headlines": [
-    "UK borrowing costs more than double as incomes flatline",
-    "Trump rules out immediate Iran offensive after Eisenkot talks",
-    "Hollywood legend Clint Eastwood dies aged 96"
+    "UK declares anti-drone zones over 150 defence sites",
+    "Fragile two-day Christmas truce begins in Ukraine",
+    "Year's biggest supermoon lights up Christmas Eve sky"
   ]
 }
