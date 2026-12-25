@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Thu 24 Dec",
-  "now": 11,
-  "hi": 13,
+  "date": "Fri 25 Dec",
+  "now": 13,
+  "hi": 14,
   "lo": 12,
   "condition": "rain",
-  "summary": "Drizzle later · 40% rain",
+  "summary": "Cloudy, drizzle · 10% rain",
   "headlines": [
-    "UK declares anti-drone zones over 150 defence sites",
-    "Fragile two-day Christmas truce begins in Ukraine",
-    "Year's biggest supermoon lights up Christmas Eve sky"
+    "Milei says US could help Argentina take Falklands",
+    "Ukraine and allies urge Russia to extend Christmas truce",
+    "US and China extend trade truce until July 2027"
   ]
 }
