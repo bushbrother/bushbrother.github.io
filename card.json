@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Fri 25 Dec",
-  "now": 13,
-  "hi": 14,
-  "lo": 12,
+  "date": "Sat 26 Dec",
+  "now": 12,
+  "hi": 13,
+  "lo": 5,
   "condition": "rain",
-  "summary": "Cloudy, drizzle · 10% rain",
+  "summary": "Afternoon rain · 95% rain",
   "headlines": [
-    "Milei says US could help Argentina take Falklands",
-    "Ukraine and allies urge Russia to extend Christmas truce",
-    "US and China extend trade truce until July 2027"
+    "HMRC owed £27bn in overdue tax amid economic squeeze",
+    "EU and NATO condemn likely Russian missile over Finland",
+    "Euro has its worst year against the dollar since 2015"
   ]
 }
