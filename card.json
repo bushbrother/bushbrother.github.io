@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Sat 26 Dec",
-  "now": 12,
-  "hi": 13,
-  "lo": 5,
+  "date": "Sun 27 Dec",
+  "now": 6,
+  "hi": 11,
+  "lo": 9,
   "condition": "rain",
-  "summary": "Afternoon rain · 95% rain",
+  "summary": "Light showers · 20% rain",
   "headlines": [
-    "HMRC owed £27bn in overdue tax amid economic squeeze",
-    "EU and NATO condemn likely Russian missile over Finland",
-    "Euro has its worst year against the dollar since 2015"
+    "Argos buyer lines up £500m to fund Sainsbury's deal",
+    "Serbia heads to the polls to elect a new president",
+    "Royal sarcophagi uncovered at Egypt's Saqqara"
   ]
 }
