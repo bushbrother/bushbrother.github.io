@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Sun 27 Dec",
-  "now": 6,
+  "date": "Mon 28 Dec",
+  "now": 11,
   "hi": 11,
-  "lo": 9,
+  "lo": 5,
   "condition": "rain",
-  "summary": "Light showers · 20% rain",
+  "summary": "Odd shower · 30% rain",
   "headlines": [
-    "Argos buyer lines up £500m to fund Sainsbury's deal",
-    "Serbia heads to the polls to elect a new president",
-    "Royal sarcophagi uncovered at Egypt's Saqqara"
+    "TUC warns PM Burnham against real-terms pay cuts",
+    "Student-backed Saicic wins Serbian presidency",
+    "Record renewables and wildlife recoveries mark 2026"
   ]
 }
