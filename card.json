@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Tue 29 Dec",
-  "now": 8,
-  "hi": 11,
-  "lo": 8,
+  "date": "Wed 30 Dec",
+  "now": 9,
+  "hi": 10,
+  "lo": 4,
   "condition": "rain",
-  "summary": "Rain later · 90% rain",
+  "summary": "Sunny spells · 70% rain",
   "headlines": [
-    "Poundstretcher nears collapse, thousands of jobs at risk",
-    "Democrats vow to rein in Trump on Cuba from January",
-    "UK watchdog warns against sharing bank logins with AI"
+    "Burnham says UK can't support US strikes on Cuba",
+    "Taiwan says Trump remarks hurt chip supply efforts",
+    "Astronauts complete spacewalk to fix ISS cooling"
   ]
 }
