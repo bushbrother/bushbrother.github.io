@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Wed 30 Dec",
-  "now": 9,
-  "hi": 10,
+  "date": "Thu 31 Dec",
+  "now": 4,
+  "hi": 8,
   "lo": 4,
   "condition": "rain",
-  "summary": "Sunny spells · 70% rain",
+  "summary": "Afternoon rain · 40% rain",
   "headlines": [
-    "Burnham says UK can't support US strikes on Cuba",
-    "Taiwan says Trump remarks hurt chip supply efforts",
-    "Astronauts complete spacewalk to fix ISS cooling"
+    "UK firms face tougher trade with 'Fortress Europe'",
+    "New Year ceasefire between Russia and Ukraine begins",
+    "Wallace and Gromit creator Nick Park is knighted"
   ]
 }
