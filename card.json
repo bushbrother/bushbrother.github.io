@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Thu 31 Dec",
+  "date": "Fri 1 Jan",
   "now": 4,
-  "hi": 8,
-  "lo": 4,
+  "hi": 5,
+  "lo": 1,
   "condition": "rain",
-  "summary": "Afternoon rain · 40% rain",
+  "summary": "Heavy rain · 95% rain",
   "headlines": [
-    "UK firms face tougher trade with 'Fortress Europe'",
-    "New Year ceasefire between Russia and Ukraine begins",
-    "Wallace and Gromit creator Nick Park is knighted"
+    "Energy price cap jumps 26% as Storm Eric hits UK",
+    "EU ban on Russian LNG imports takes full effect",
+    "Hong Kong rings in 2027 with record fireworks show"
   ]
 }
