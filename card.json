@@ -1,14 +1,14 @@
 {
   "place": "Walton-on-Thames",
-  "date": "Fri 1 Jan",
-  "now": 4,
+  "date": "Sat 2 Jan",
+  "now": 1,
   "hi": 5,
-  "lo": 1,
-  "condition": "rain",
-  "summary": "Heavy rain · 95% rain",
+  "lo": -2,
+  "condition": "partly_cloudy",
+  "summary": "Cold, sunny spells · 20% rain",
   "headlines": [
-    "Energy price cap jumps 26% as Storm Eric hits UK",
-    "EU ban on Russian LNG imports takes full effect",
-    "Hong Kong rings in 2027 with record fireworks show"
+    "Channel small boat crossings hit six-year low",
+    "Greece first in EU to ban social media for under-15s",
+    "Physicist proposes a possible fifth force of nature"
   ]
 }
